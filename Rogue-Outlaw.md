@@ -4,5 +4,5 @@
  ## Useful macros:
 	 - /awful cast [@cursor] Grappling Hook
 	 - /ap KS_BR
- ## Logs:
+ ## Logs
 ![Logs](https://i.imgur.com/Jct1mlo.png)
