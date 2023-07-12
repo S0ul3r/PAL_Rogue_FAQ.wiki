@@ -25,16 +25,6 @@
 	- /ap trinket1
 	- /ap trinket2
 
-# Rogue: Outlaw
-
- - Adrenaline Rush is set up to Time To Die check, so if it isn't popped for some enemies (because they die too fast) and you want to use it anyway, pop it manually
- - KS/BR will only be used if we have an energy deficit otherwise they are not worth using
- - Mode: toggle is for specifying if you want to use Single Target only rotation or AUTO for automatic adapting for # of targets situation
- ## Useful macros:
-	 - /awful cast [@cursor] Grappling Hook
-	 - /ap KS_BR
-![Logs](https://i.imgur.com/Jct1mlo.png)
-
 # Rogue: Subtlety
 
 - Subtlety requires a bit more brain than outlaw so if you want to have good performance in M+ you need to manage your cds well, macros below help saving/popping them
