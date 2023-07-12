@@ -1,3 +1,4 @@
+[![Rogue S0ul Rotation video](http://img.youtube.com/vi/kZ0IGSSiYlM/0.jpg)](http://www.youtube.com/watch?v=kZ0IGSSiYlM "Video Title")
 
 # Always make sure you are not Kyrian covenant! (change to Necrolord, otherwise it will cause rotation to hang)
 # Rogue: All classes
