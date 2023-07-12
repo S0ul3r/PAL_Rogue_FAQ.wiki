@@ -3,11 +3,11 @@
 - Burst toggle is affecting all major and minor CDs (I disable burst when the tank is gathering packs in M+)
 - Prio Rota toggle - when enabled rotation will funnel the targeted enemy
 
- ## Useful macros:
+ ## Useful macros
 	 - /ap cooldown
 	 - /ap apburst
 	 - /ap priority
-	 
+ ## Logs 
 |![NO23](https://i.imgur.com/twuUuJf.png) ![RLP24](https://i.imgur.com/KEdWIBn.png)|
 |:--:| 
 | *NO 23 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; AA 24* |
