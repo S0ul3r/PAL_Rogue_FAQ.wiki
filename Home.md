@@ -15,13 +15,14 @@
 ## Useful macros:
 	- /ap cooldown
 	- /awful cast Feint
+	- /awful cast Shuriken Tornado
 	- /awful cast [@cursor] Distract
-	- /cast [@focus]Tricks of the Trade
+	- /cast [@focus] Tricks of the Trade
 	- /ap trinket1
 	- /ap trinket2
 # Rogue: Outlaw
- - Adrenaline Rush is set up to Time To Die check, so if it isnt popped for some enemies (because they die to fast) and you want to use it anyway, pop it manually
- - KS/BR will only be used if we have energy deficit otherwise they are not worth using
+ - Adrenaline Rush is set up to Time To Die check, so if it isn't popped for some enemies (because they die too fast) and you want to use it anyway, pop it manually
+ - KS/BR will only be used if we have an energy deficit otherwise they are not worth using
  - Mode: toggle is for specifying if you want to use Single Target only rotation or AUTO for automatic adapting for # of targets situation
  ## Useful macros:
 	 - /awful cast [@cursor] Grappling Hook
@@ -30,9 +31,9 @@
 
 # Rogue: Subtlety
 - Subtlety requires a bit more brain than outlaw so if you want to have good performance in M+ you need to manage your cds well, macros below help saving/popping them
-- Cooldown toggle is onlt affecting Shadow Blades
-- Burst toggle is affecting all major and minor CDs (I disable burst when tank is gathering packs in M+)
-- Prio Rota toggle - when enabled rotation will funnel targeted enemy
+- Cooldown toggle is only affecting Shadow Blades
+- Burst toggle is affecting all major and minor CDs (I disable burst when the tank is gathering packs in M+)
+- Prio Rota toggle - when enabled rotation will funnel the targeted enemy
 
  ## Useful macros:
 	 - /ap cooldown
@@ -52,21 +53,21 @@
 | *NO 23 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; SBG 24* |
 
 # Rogue: Assassination
-- Only good for terros fight, but even there I dont use it :)
+- Only good for pure Single Target fights, but even there I still prefer Subtlety :)
 ## Useful macros:
 	 - /ap cooldown
 	 
 I don't play that spec except for testing purposes so I don't have logs for it (if anyone has some share them with me I will add them if author agrees)
-# Rogue basic knowlege
+# Rogue basic knowledge
 
-I won't be providing any answers regarding what talents to use what are BiS items, enchantments or consumables. Rotations will work with every single build and if for some talent they will not work just make a ticket and post what is wrong. Before asking questions mentioned in previous sentence check those rogue knowlege sources:
+I won't be providing any answers regarding what talents to use and what are BiS items, enchantments or consumables. Rotations will work with every single build and if for some talent they will not work just make a ticket and post what is wrong. Before asking questions mentioned in the previous sentence check those rogue knowledge sources:
 - [Ravenhold discord]
 - [Wowhead guides]
 - [Fuu's simulation sheet]
 - [Rogue WCL]
 - [Subtlety Yoda's FAQ]
 
-[//]: # (These are reference links used in the body of this note and get stripped out when the markdown processor does its job. There is no need to format nicely because it shouldn't be seen. Thanks SO - http://stackoverflow.com/questions/4823468/store-comments-in-markdown-syntax)
+[//]: # (These are reference links used in the body of this note and get stripped out when the markdown processor does its job. There is no need to format it nicely because it shouldn't be seen. Thanks SO - http://stackoverflow.com/questions/4823468/store-comments-in-markdown-syntax)
 [Ravenhold discord]: https://discord.gg/ravenholdt
 [Wowhead guides]: https://www.wowhead.com/class=4/rogue
 [Fuu's simulation sheet]: https://docs.google.com/spreadsheets/d/e/2PACX-1vRq3Nn1ZvFwaXf1wQTr1RalpWbJTIhQp5xGwEyDTVWyuBWLP9_2rqqsxJSPQJLJAkIiKHy49pVfqEWu/pubhtml#
