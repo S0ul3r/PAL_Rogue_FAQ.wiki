@@ -6,24 +6,16 @@
 
 - Settings that I use are not much different than yours and they won't make you do more dmg
 - Interrupts with offGCD spells like kidney, cheap, gouge might not always work if you have interrupt % > 40
-- NN is not fully supported, so for now rogue rotation mgiht now work to fullest on this unlocker
 - Refresh time 0.1 is more than enough
-- Testing on dummies works ok only on English clients (still it is best to test on real enemies)
+- Testing on dummies is not always the best way to test rotation
 - If you want to have good logs in raid play with good players, kill times affect logs a lot and most of the times it is hard to get good logs if you play with bad players (there are exceptions though)
 - Interrupt system: (there are DR checks for them from awful, but they dont seem to always detect DR, probably thats why they are called awful)
 	- Kick - it will only use those spells for kickable spells
 	- Stun - it will only use those spells for unkickable but stunnable spells
 	- Both - it will only use those spells for kickable and stunnable spells
-- Wheatstone won't be used in single target, if you want it to be used in ST pop it manually. Won't add it to ST because it is too situational for M+ when you want to save it and when you want to pop it ST.
 
 ## Useful macros
-	- /ap cooldown
-	- /awful cast Feint
-	- /awful cast Shuriken Tornado
-	- /awful cast [@cursor] Distract
 	- /cast [@focus] Tricks of the Trade
-	- /ap trinket1
-	- /ap trinket2
 
 # Rogue basic knowledge
 
