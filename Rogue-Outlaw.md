@@ -3,7 +3,7 @@
  - Only blind is used for incorp, when their cast is higher than 40% and in 15yr range (blind range)
 
  ## Useful macros
- - /prefix help
+         - /prefix help
 	 - /prefix cast target blind
 	 - /prefix cast target cheap shot
 	 - /prefix cast cursor distract
