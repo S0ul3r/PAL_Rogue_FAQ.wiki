@@ -1,9 +1,18 @@
- - Adrenaline Rush is set up to Time To Die check, so if it isn't popped for some enemies (because they die too fast) and you want to use it anyway, pop it manually
- - KS/BR will only be used if we have an energy deficit otherwise they are not worth using
- - Mode: toggle is for specifying if you want to use Single Target only rotation or AUTO for automatic adapting for # of targets situation
+ - SD and Vanish and some trinkets are set up to Time To Die check, so if it isn't popped for some enemies (because they die too fast) and you want to use it anyway, pop it manually
+ - BR will only be used if we have an energy deficit otherwise they are not worth using
+ - Only blind is used for incorp, when their cast is higher than 40% and in 15yr range (blind range)
+
  ## Useful macros
-	 - /awful cast [@cursor] Grappling Hook
-	 - /ap KS_BR
+         - /prefix help
+	 - /prefix cast target blind
+	 - /prefix cast target cheap shot
+	 - /prefix cast cursor distract
+	 - /prefix  cast player feint
+	 - /prefix cast target kidney shot
+	 - /cast [@cursor] Grappling Hook
+	 - /cast [@mouseover, nodead, exists][] Shadowstep
+	 - /cast [@focus][] Tricks of the Trade
+
 ## Logs 
 |![AD24](https://i.imgur.com/g2yIc6E.png) ![BRH24](https://i.imgur.com/fZ2RwHG.png)|
 |:--:| 
