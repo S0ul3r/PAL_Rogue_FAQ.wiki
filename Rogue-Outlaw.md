@@ -14,9 +14,9 @@
 	 - /cast [@focus][] Tricks of the Trade
 
 ## Logs 
-|![AD24](https://i.imgur.com/g2yIc6E.png) ![BRH25](https://i.imgur.com/g76oC3w.png)|
+|![AD26](https://i.imgur.com/F7uKAb8.png) ![BRH25](https://i.imgur.com/g76oC3w.png)|
 |:--:| 
-| *AD 24 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; BRH 25* |
+| *AD 26 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; BRH 25* |
 | ![DHT25](https://i.imgur.com/utduSLB.png) ![Fall24](https://i.imgur.com/j4I4BkZ.png) | 
 | *DHT 26 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; Fall24* |
 | ![Rise22](https://i.imgur.com/qUG0he5.png) ![TotT25](https://i.imgur.com/uskXpE4.png) | 
