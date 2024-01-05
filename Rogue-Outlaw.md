@@ -7,7 +7,7 @@
 	 - /prefix cast target blind
 	 - /prefix cast target cheap shot
 	 - /prefix cast cursor distract
-	 - /prefix  cast player feint
+	 - /prefix cast player feint
 	 - /prefix cast target kidney shot
 	 - /cast [@cursor] Grappling Hook
 	 - /cast [@mouseover, nodead, exists][] Shadowstep
