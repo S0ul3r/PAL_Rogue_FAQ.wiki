@@ -9,10 +9,6 @@
 - Refresh time 0.1 is more than enough
 - Testing on dummies is not always the best way to test rotation
 - If you want to have good logs in raid play with good players, kill times affect logs a lot and most of the times it is hard to get good logs if you play with bad players (there are exceptions though)
-- Interrupt system: (there are DR checks for them from awful, but they dont seem to always detect DR, probably thats why they are called awful)
-	- Kick - it will only use those spells for kickable spells
-	- Stun - it will only use those spells for unkickable but stunnable spells
-	- Both - it will only use those spells for kickable and stunnable spells
 
 ## Useful macros
 	- /cast [@focus] Tricks of the Trade
