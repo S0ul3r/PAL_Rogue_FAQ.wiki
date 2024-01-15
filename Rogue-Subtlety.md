@@ -1,6 +1,4 @@
 - Subtlety requires a bit more brain than outlaw so if you want to have good performance in M+ you need to manage your CDs well, macros below help to save/pop them
-- Cooldown toggle is only affecting Shadow Blades
-- Burst toggle is affecting all major and minor CDs
 - Prio Rota toggle - when enabled rotation will funnel the targeted enemy
 
  ## Raid 10.2
