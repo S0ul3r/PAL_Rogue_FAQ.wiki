@@ -1,13 +1,16 @@
-- Subtlety requires a bit more brain than outlaw so if you want to have good performance in M+ you need to manage your cds well, macros below help saving/popping them
+- Subtlety requires a bit more brain than outlaw so if you want to have good performance in M+ you need to manage your CDs well, macros below help to save/pop them
 - Cooldown toggle is only affecting Shadow Blades
-- Burst toggle is affecting all major and minor CDs (I disable burst when the tank is gathering packs in M+)
+- Burst toggle is affecting all major and minor CDs
 - Prio Rota toggle - when enabled rotation will funnel the targeted enemy
 
+ ## Raid 10.2
+- Make sure to set up min enemies for Tornado accordingly depending on the raid boss (I suggest adding Tornado to the manual macro cast)
+- For Smolderon we detect Ignited Essence Buff, if we have it cooldowns will be popped to it, if they are available, make sure to save CDs and enable them during intermission
+- The same goes for other fights you need to sometimes hold your CDs, so do research about bosses, I am not going to teach you how to play.
+
  ## Useful macros
-	 - /ap cooldown
-	 - /ap apburst
-	 - /ap priority
- ## Logs 
+
+ ## Old Logs (10.0 and 10.1) I don't use it for M+ for 10.2
 |![NO23](https://i.imgur.com/twuUuJf.png) ![RLP24](https://i.imgur.com/KEdWIBn.png)|
 |:--:| 
 | *NO 23 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; AA 24* |
