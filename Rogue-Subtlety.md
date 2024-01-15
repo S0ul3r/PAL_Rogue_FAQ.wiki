@@ -9,17 +9,17 @@
 - The same goes for other fights you need to sometimes hold your CDs, so do research about bosses, I am not going to teach you how to play.
 
  ## Useful macros
-- /prefix help
-- /prefix CD - cooldowns: CB, SB, Tornado, ST, trinkets
-- /prefix SD - cooldowns: SD
-- /prefix SoD - cooldowns: SoD
-- /prefix FLAG - cooldowns: Flagellation and Sepsis
-- /prefix VANISH - cooldowns: Vanish
-- /prefix cast target blind
-- /prefix cast target cheap shot
-- /prefix cast cursor distract
-- /prefix cast player feint
-- /prefix cast target kidney shot
+`- /prefix help`
+`- /prefix CD        - cooldowns: CB, SB, Tornado, ST, trinkets`
+`- /prefix SD        - cooldowns: SD`
+`- /prefix SoD       - cooldowns: SoD`
+`- /prefix FLAG      - cooldowns: Flagellation and Sepsis`
+`- /prefix VANISH    - cooldowns: Vanish`
+`- /prefix cast target blind`
+`- /prefix cast target cheap shot`
+`- /prefix cast cursor distract`
+`- /prefix cast player feint`
+`- /prefix cast target kidney shot`
 
  ## Old Logs (10.0 and 10.1) I don't use it for M+ for 10.2
 |![NO23](https://i.imgur.com/twuUuJf.png) ![RLP24](https://i.imgur.com/KEdWIBn.png)|
