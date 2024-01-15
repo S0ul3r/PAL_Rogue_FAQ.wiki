@@ -10,11 +10,11 @@
 
  ## Useful macros
 - /prefix help
-- /prefix CD
-- /prefix SD
-- /prefix SoD
-- /prefix FLAG
-- /prefix VANISH
+- /prefix CD - cooldowns: CB, SB, Tornado, ST, trinkets
+- /prefix SD - cooldowns: SD
+- /prefix SoD - cooldowns: SoD
+- /prefix FLAG - cooldowns: Flagellation and Sepsis
+- /prefix VANISH - cooldowns: Vanish
 - /prefix cast target blind
 - /prefix cast target cheap shot
 - /prefix cast cursor distract
