@@ -4,7 +4,7 @@
 
 # Rogue: All classes
 
-- Settings that I use are not much different than yours and they won't make you do more dmg
+- Settings/talents that I use are not much different than yours and they won't make you do more dmg
 - Interrupts with offGCD spells like kidney, cheap, gouge might not always work if you have interrupt % > 40
 - Refresh time 0.1 is more than enough
 - Testing on dummies is not always the best way to test rotation
