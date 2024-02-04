@@ -1,3 +1,4 @@
+ - CDs toggle controls AR, SD, GS, KS, CB and KiR
  - SD and Vanish and some trinkets are set up to Time To Die check, so if it isn't popped for some enemies (because they die too fast) and you want to use it anyway, pop it manually
  - BR will only be used if we have an energy deficit otherwise they are not worth using
  - Only blind is used for incorp, when their cast is higher than 40% and in 15yr range (blind range)
