@@ -1,6 +1,5 @@
 - Subtlety requires a bit more brain than outlaw so if you want to have good performance in M+ you need to manage your CDs well, macros below help to save/pop them
 - Prio Rota toggle - when enabled rotation will funnel the targeted enemy
-- CDs toggle controls SB, Shuriken Tornado and trinkets
 
  ## Raid 10.2
 - Make sure to set up min enemies for Tornado accordingly depending on the raid boss (I suggest adding Tornado to the manual macro cast)
@@ -10,7 +9,7 @@
  ## Useful macros
 ```
 - /prefix help
-- /prefix CD        - cooldowns: CB, SB, Tornado, ST, trinkets
+- /prefix CD        - cooldowns: SB, Tornado, trinkets
 - /prefix SD        - cooldowns: SD
 - /prefix SoD       - cooldowns: SoD
 - /prefix FLAG      - cooldowns: Flagellation and Sepsis
