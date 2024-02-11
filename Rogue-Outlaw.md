@@ -15,7 +15,7 @@
 	 - /cast [@focus][] Tricks of the Trade
 
 ## Logs 
-|![AD28](https://i.imgur.com/EocnVuz.png) ![BRH28](https://imgur.com/ck9ro2s) |
+|![AD28](https://i.imgur.com/EocnVuz.png) ![BRH28](https://i.imgur.com/ck9ro2s.png) |
 |:--:| 
 | *AD 28 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; BRH 28* |
 | ![DHT25](https://i.imgur.com/utduSLB.png) ![Fall27](https://i.imgur.com/xaYsdgR.png) | 
