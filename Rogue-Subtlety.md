@@ -12,6 +12,7 @@
 - /prefix CD        - cooldowns: SB, Tornado, trinkets
 - /prefix SD        - cooldowns: SD
 - /prefix SoD       - cooldowns: SoD
+- /prefix prio      - Toggles the Priority Rotation on and off
 - /prefix FLAG      - cooldowns: Flagellation and Sepsis
 - /prefix VANISH    - cooldowns: Vanish
 - /prefix cast target blind
