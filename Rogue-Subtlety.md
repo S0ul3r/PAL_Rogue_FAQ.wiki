@@ -1,4 +1,4 @@
-- Subtlety requires a bit more brain than outlaw so if you want to have good performance in M+ you need to manage your CDs well, macros below help to save/pop them
+- Subtlety requires a bit more brain than outlaw so if you want to have good performance in M+/raid you need to manage your CDs well, macros below help to save/pop them
 - Prio Rota toggle - when enabled rotation will funnel the targeted enemy
 
  ## Raid 10.2
