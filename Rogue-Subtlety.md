@@ -6,9 +6,9 @@
 - For Smolderon we detect Ignited Essence Buff, if we have it cooldowns will be popped to it, if they are available, make sure to save CDs and enable them during intermission. If you want to use CR logic for it disable flagellation completely.
 - The same goes for other fights you need to sometimes hold your CDs, so do research about bosses, I am not going to teach you how to play.
 - I implemented some boss logic:
-> Gnarlroot - it will hold cooldowns after branches are destroyed
-> Smolderon - it will pause rotation before the big burst phase happens and use cooldowns (have flagellation disabled for this fight)
-> Tindral - it will triple vanish on pull, use flagellation in between SB window and force tornado before roots happen
+* Gnarlroot - it will hold cooldowns after branches are destroyed
+* Smolderon - it will pause rotation before the big burst phase happens and use cooldowns (have flagellation disabled for this fight)
+* Tindral - it will triple vanish on pull, use flagellation in between SB window and force tornado before roots happen
 
  ## Useful macros
 ```
