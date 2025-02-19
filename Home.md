@@ -4,14 +4,18 @@
 
 # Rogue: All classes
 
-- Settings/talents that I use are not much different than yours and they won't make you do more dmg
-- Interrupts with offGCD spells like kidney, cheap, gouge might not always work if you have interrupt % > 40
+- Settings/talents that I use are not much different than yours and they won't make you do more dmg, what will make you do more damage is toggling cooldowns at the correct times, for that you need brain, game knowledge and raid/m+ planner.
+- Interrupts with offGCD spells like kidney, cheap, gouge might not always work if you have *interrupt %* < 40
 - Refresh time 0.1 is more than enough
-- Testing on dummies is not always the best way to test rotation
+- Testing on dummies is not always the best way to test rotation, because in rested aeria not everything will be taken in calculation.
 - If you want to have good logs in raid play with good players, kill times affect logs a lot and most of the times it is hard to get good logs if you play with bad players (there are exceptions though)
 
 ## Useful macros
-	- /cast [@focus] Tricks of the Trade
+
+`/cast [@focus] Tricks of the Trade`
+
+`#showtooltip`
+`/cast [@mouseover, nodead, exists][] Shadowstep`
 
 # Rogue basic knowledge
 
