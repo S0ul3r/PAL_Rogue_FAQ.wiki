@@ -14,8 +14,8 @@
 
 `/cast [@focus] Tricks of the Trade`
 
-`#showtooltip`
-`/cast [@mouseover, nodead, exists][] Shadowstep`
+`#showtooltip
+/cast [@mouseover, nodead, exists][] Shadowstep`
 
 # Rogue basic knowledge
 
