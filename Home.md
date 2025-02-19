@@ -12,10 +12,8 @@
 
 ## Useful macros
 
-`/cast [@focus] Tricks of the Trade`
-
-`#showtooltip\n
-/cast [@mouseover, nodead, exists][] Shadowstep`
+- `/cast [@focus] Tricks of the Trade`
+- `/cast [@mouseover, nodead, exists][] Shadowstep`
 
 # Rogue basic knowledge
 
