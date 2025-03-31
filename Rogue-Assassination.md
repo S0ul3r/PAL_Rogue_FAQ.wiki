@@ -2,15 +2,15 @@
 ## Useful macros
 	 - /ap cooldown
 ## Logs	 
-# Patch 11.1
+#### Patch 11.1
 
-|![CM13](https://i.imgur.com/vQvRblv.png) ![DFC13]() |
+|![CM](https://i.imgur.com/vQvRblv.png) ![DFC]() |
 |:--:| 
 | *CM 13 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; DFC 13* |
-|![]() ![]() | 
+|![FG]() ![ML]() | 
 | *FG 13 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; WS 13* |
-|![PofSF13](https://i.imgur.com/GXv9AFn.png) ![ML13](https://i.imgur.com/MMhXryo.png) | 
+|![PofSF](https://i.imgur.com/GXv9AFn.png) ![ML](https://i.imgur.com/MMhXryo.png) | 
 | *PofSF 13 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; ML 13* |
-|![TR13](https://i.imgur.com/uI3lEOw.png) ![]() | 
+|![TR](https://i.imgur.com/uI3lEOw.png) ![ToP]() | 
 | *TR 13 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; ToP 13* |
 
