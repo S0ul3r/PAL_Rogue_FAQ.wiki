@@ -27,7 +27,7 @@
 ## Logs	 
 #### Patch 11.1
 
-|![CM](https://i.imgur.com/vQvRblv.png) ![DFC]() |
+|![CM](https://i.imgur.com/vQvRblv.png) ![DFC](https://i.imgur.com/vlG3rMA.png) |
 |:--:| 
 | *CM 13 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; DFC 13* |
 |![FG]() ![ML]() | 
