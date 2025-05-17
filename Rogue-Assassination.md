@@ -30,7 +30,7 @@
 |![CM](https://i.imgur.com/UySDXNR.png) ![DFC](https://i.imgur.com/3F8DQ2l.png) |
 |:--:| 
 | *CM  &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; DFC* |
-|![FG](https://i.imgur.com/hBODRH9.png) ![ML](https://i.imgur.com/FxDVdyK.png) | 
+|![FG](https://i.imgur.com/hBODRH9.png) ![ML](https://i.imgur.com/HqMx2HM.png) | 
 | *FG  &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; ML* |
 |![PofSF](https://i.imgur.com/Un3pKU9.png) ![WS](https://i.imgur.com/8rII1mh.png) | 
 | *PofSF  &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; WS* |
